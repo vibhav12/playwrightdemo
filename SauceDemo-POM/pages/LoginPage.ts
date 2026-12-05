@@ -26,7 +26,7 @@ export class LoginPage {
         this.username = page.getByTestId('username')
         // page.locator - identifies an element on the webpage
         // [data-test="username"]   - is a CSS attribute selector
-
+        console.log ("Launch application")
         this.password = this.page.locator('[data-test="password"]');
 
         this.loginButton = this.page.locator('[data-test="login-button"]');
